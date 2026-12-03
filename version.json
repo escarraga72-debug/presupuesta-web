@@ -1,6 +1,6 @@
 {
-  "version": "0.3.16",
-  "build": 16,
+  "version": "0.3.18",
+  "build": 18,
   "apk": "https://github.com/escarraga72-debug/presupuesta-web/releases/latest/download/presupuesta.apk",
-  "notas": "Nuevo: Invita y gana. Comparte tu código: por cada 5 empresas que se suscriban, 1 mes gratis."
+  "notas": "Nuevo: agente IA que calcula el presupuesto con precios de mercado y de tiendas, medir con foto, varias fotos, pedir cambios a la IA y facturas con desglose."
 }
